@@ -3,7 +3,7 @@ module github.com/chenwei791129/kubecfg
 go 1.27.4
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	golang.org/x/term v0.48.0
 	k8s.io/client-go v0.37.3
 	sigs.k8s.io/yaml v1.6.0
